@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "settings": {
+    "appearanceTools": true
+  },
+  "styles": {
+    "spacing": {
+      "blockGap": "0"
+    }
+  }
+}

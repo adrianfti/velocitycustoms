@@ -1,0 +1,47 @@
+/*
+Theme Name: Velocity Customs
+Author: Adrian Iftimie
+Version: 1.0.0
+Text Domain: velocitycustoms
+*/
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+.about-page {
+    background-color: #080808;
+
+    background-image:
+        radial-gradient(
+            ellipse at top left,
+            rgba(180, 10, 35, 0.2),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at center right,
+            rgba(150, 5, 30, 0.15),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at bottom left,
+            rgba(180, 10, 35, 0.18),
+            transparent 40%
+        );
+
+    background-repeat: no-repeat;
+}
+
+.site-banner {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  color: white;
+  background: black;
+  display: flex;
+  justify-content: center;
+  margin: auto;
+  padding-block: 10px;
+}

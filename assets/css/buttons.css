@@ -1,0 +1,127 @@
+.button-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--color-button);
+  color: var(--color-text);
+  font-size: 16px;
+  font-family: var(--font-secondary);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  border: 2px solid var(--color-button);
+  border-radius: 30px;
+  padding: 10px 20px;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.button-primary::after {
+  content: "→";
+  display: inline-block;
+  transition: transform 0.25s ease;
+}
+
+.button-primary:hover,
+.button-primary:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+.button-primary:hover::after,
+.button-primary:focus-visible::after {
+  transform: translateX(6px);
+}
+
+.button-primary:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button-primary,
+  .button-primary::after {
+    transition: none;
+  }
+}
+
+.button-secondary {
+  display: inline-block;
+  color: var(--color-text);
+  font-size: 16px;
+  font-family: var(--font-secondary);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  border: 2px solid white;
+  border-radius: 30px;
+  padding: 10px 20px;
+  background-color: transparent;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background-color 0.3s ease-out,
+    color 0.3s ease-out;
+
+  &:hover,
+  &:focus-visible {
+    color: var(--color-accent);
+    background-color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+  }
+
+  &:active {
+    transform: translateY(0);
+    box-shadow: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button-secondary {
+    transition: none;
+  }
+}
+
+.button-tertiary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text);
+  font-family: var(--font-secondary);
+  font-size: 18px;
+  text-decoration: none;
+  cursor: pointer;
+  position: relative;
+
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 2px;
+  padding-bottom: 2px;
+  transition: background-size 0.3s ease;
+
+  &::after {
+    content: "→";
+    display: inline-block;
+    transition: transform 0.25s ease;
+  }
+
+  &:hover,
+  &:focus-visible {
+    background-size: 100% 2px;
+  }
+
+  &:hover::after,
+  &:focus-visible::after {
+    transform: translateX(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button-tertiary,
+  .button-tertiary::after {
+    transition: none;
+  }
+}

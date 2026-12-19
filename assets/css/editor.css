@@ -1,0 +1,59 @@
+/* Gutenberg editor background */
+.editor-styles-wrapper {
+  background-color: #f0f2f5;
+}
+
+/* Shared block styling */
+.editor-styles-wrapper .wp-block.vc-editor-block {
+  box-sizing: border-box;
+  width: calc(100% - 64px);
+  max-width: 1300px;
+  margin: 40px auto;
+  border-radius: 6px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.2s ease;
+}
+
+/* Hover state */
+.editor-styles-wrapper .wp-block.vc-editor-block:hover {
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Selected block */
+.editor-styles-wrapper .wp-block.vc-editor-block.is-selected {
+  box-shadow:
+    0 0 0 2px #e63946,
+    0 6px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Page title */
+.editor-styles-wrapper .wp-block-post-title {
+  max-width: 1100px;
+  width: calc(100% - 64px);
+  margin: 40px auto;
+  font-size: 32px;
+  font-weight: 700;
+  color: #1e1e1e;
+}
+
+/* Smaller editor viewports */
+@media (max-width: 768px) {
+  .editor-styles-wrapper .wp-block.vc-editor-block,
+  .editor-styles-wrapper .wp-block-post-title {
+    width: calc(100% - 32px);
+    margin: 24px auto;
+  }
+}
+
+
+/* to be moved into services-carousel */
+.wp-block-velocitycustoms-services-carousel {
+    .swiper {
+        .swiper-wrapper {
+            .swiper-slide {
+                max-width: 300px;
+                margin-right: 20px;
+            }
+        }
+    }
+}
